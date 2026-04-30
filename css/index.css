@@ -1,0 +1,466 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+/* start headerr section */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.header-section{
+    width: 100%;
+    height: 100vh;
+    background-image: url(../images/img-1.png);
+    background-size: cover;
+    background-position-x: right;
+    background-position-y: top;
+}
+.header-section::before{
+    content: '';
+    width: 100%;
+    height: 100vh;
+    position: absolute;
+    background-color: rgba(255, 255, 255, 0.535);
+}
+.header-section .nav-left ul{
+    z-index: 1000;
+    position: fixed;
+}
+.header-section .nav-left ul li{
+    list-style: none;
+    width: 50%;
+    height: 50%;
+    background-color: #f2f3f5;
+    display: flex;
+    padding: 16px;
+    border-radius: 50%;
+    margin: 5px 0px;
+    transform: 0.2s ease;
+}
+.header-section .nav-left ul li i{
+    font-size: 20px;
+}
+.header-section .nav-left ul .active{
+    background-color: #0563bb;
+}
+.header-section .nav-left ul .active i{
+    color: #fff;
+}
+.header-section .nav-left ul li span{
+    font-family: "Ubuntu", sans-serif;
+    opacity: 0;
+}
+.header-section .nav-left ul li:hover{
+    width: 100%;
+    border-radius: 30px;
+    background-color: #0563bb;
+}
+.header-section .nav-left ul li:hover i{
+    color: #fff;
+}
+.header-section .nav-left ul li:hover span{
+    opacity: 1;
+    color: #fff;
+}
+.header-section .header-content{
+    z-index: 0.7;
+}
+.header-section .header-content h1{
+    font-family: "Ubuntu", sans-serif;
+    font-size: 62px;
+    margin: 0px 20px;
+}
+.header-section .header-content h4{
+    font-family: "Ubuntu", sans-serif;
+    font-size: 30px;
+    margin: 0px 20px;
+}
+.header-section .header-content i{
+    font-size: 20px;
+    margin: 30px 20px;
+}
+.header-section .header-content h4 span{
+    color: #0563bb;
+}
+.header-section .header-content h5{
+    font-family: "Ubuntu", sans-serif;
+    font-size: 40px;
+    margin: 0px 45px;
+    color: #0563bb; 
+}
+.header-section .header-content h2{
+    font-family: "Ubuntu", sans-serif;
+    font-size: 45px;
+    margin: 0px 45px;
+    color: brown;
+}
+/* end header section */
+
+/* start responsible nav */
+.mobile-nav{
+    position: fixed;
+    width: 250px;
+    height: 100vh;
+    background-color: #fff;
+    box-shadow: 0px 0px 5px #ccc;
+    z-index: 1000;
+    padding: 20px;
+    opacity: 0;
+}
+.mobile-nav ul{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+.mobile-nav ul li{
+    width: 100%;
+    height: 50px;
+    list-style: none;
+    background-color: #f2f3f5;
+    border-radius: 25px;
+    margin: 8px 0px;
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    transition: 0.3s ease;
+}
+.mobile-nav ul .active{
+    background: #0563bb;
+    color: #fff;
+}
+.mobile-nav ul li:hover{
+      background: #0563bb;
+    color: #fff;
+}
+.nav-icon-box i{
+    font-size: 30px;
+    padding: 0 20px;
+    z-index: 100;
+    opacity: 0;
+}
+/* end responsible nav */
+
+/* start fact section */
+.fact-section .fact-box i{
+    padding: 15px;
+    background-color: #0563bb;
+    font-size: 30px;
+    border-radius: 50%;
+    color: #fff;
+}
+.fact-section .fact-box h2{
+    font-family: ubuntu,sans-serif;
+    color: #45505b;
+}
+.fact-section .fact-box small{
+    font-family: sans-serif;
+}
+/* end fact section */
+
+/* start skil section coding */
+    .skill-section .progress{
+        border-radius: 0px !important;
+        height: 10px !important;
+    }
+    .skill-section .progress .progress-bar{
+        width: 80%;
+        background-color: #0563bb;
+
+    }
+    .skill-section .container .core-skills, .core-skill-two{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        font-family: ubuntu,sans-serif;
+    }
+/* end skill section coding */
+
+/* start resume section */
+.resume-section .resume-box{
+    border-left: 2px solid #0563bb;
+    position: relative;
+}
+.resume-section .resume-box::before{
+    content: '';
+    position: absolute;
+    width: 19px;
+    height: 19px;
+    border-radius: 50%;
+    border: 2px solid #0563bb;
+    background-color: #fff;
+    top: 0;
+    left: -9px;
+}
+.resume-section h2{
+    color: #45505b;
+    font-family: ubuntu,sans-serif;
+}
+.resume-section .resume-box h4{
+    font-family: 'Ubuntu',sans-serif;
+    color: #0563bb;
+}
+.resume-section .resume-box p{
+    font-style: italic;
+    font-size: 18px;
+}
+/* end resume section */
+
+/* start portfolio section */
+.portfolio-section ul li a{
+    font-family: 'Ubuntu',sans-serif;
+    color: #45505b;
+}
+.portfolio-box-1,
+.portfolio-box-2,
+.portfolio-box-3,
+.portfolio-box-4,
+.portfolio-box-5,
+.portfolio-box-6,
+.portfolio-box-7,
+.portfolio-box-8,
+.portfolio-box-9{
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.portfolio-section, .content-list-1, .content-list-2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.portfolio-section p{
+    font-family: 'Ubuntu',sans-serif;
+    font-style: italic;
+}
+.portfolio-box-1{
+    width: 100%;
+    height: 422px;
+    background-image: url(../images/architecture.jpg);
+}
+.portfolio-box-2{
+    width: 100%;
+    height: 622px;
+    background-image: url(../images/interior.jpg);
+}
+.portfolio-box-3{
+    width: 100%;
+    height: 279px;
+    background-image: url(../images/coding.jpg);
+}
+.portfolio-box-4{
+    width: 100%;
+    height: 622px;
+    background-image: url(../images/uiux.jpg);
+}
+.portfolio-box-5{
+    width: 100%;
+    height: 276px;
+    background-image: url(../images/softwre.jpg);
+}
+.portfolio-box-6{
+    width: 100%;
+    height: 235px;
+    background-image: url(../images/server.jpg);
+}
+.portfolio-box-7{
+    width: 100%;
+    height: 276px;
+    background-image: url(../images/develop.jpg);
+}
+.portfolio-box-8{
+    width: 100%;
+    height: 276px;
+    background-image: url(../images/hardwre.jpg);
+}
+.portfolio-box-9{
+    width: 100%;
+    height: 276px;
+    background-image: url(../images/robot.jpg);
+}
+.portfolio-shadow-box{
+    width: 50%;
+    height: 50%;
+    background-color: rgba(246, 246, 246, 0.955);
+    position: relative;
+    transition: 0.4s ease-in-out;
+    opacity: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.portfolio-shadow-box::before{
+    content: '';
+    width: 48px;
+    height: 48px;
+    position: absolute;
+    border-top: 3px solid #d7dce1;
+    border-left: 3px solid #d7dce1;
+    left: 30px;
+    top: 30px;
+}
+.portfolio-shadow-box::after{
+    content: '';
+    width: 48px;
+    height: 48px;
+    position: absolute;
+    border-bottom: 3px solid #d7dce1;
+    border-right: 3px solid #d7dce1;
+    right: 30px;
+    bottom: 30px;
+}
+.portfolio-box-1:hover .portfolio-shadow-box,
+.portfolio-box-2:hover .portfolio-shadow-box,
+.portfolio-box-3:hover .portfolio-shadow-box,
+.portfolio-box-4:hover .portfolio-shadow-box,
+.portfolio-box-5:hover .portfolio-shadow-box,
+.portfolio-box-6:hover .portfolio-shadow-box,
+.portfolio-box-7:hover .portfolio-shadow-box,
+.portfolio-box-8:hover .portfolio-shadow-box,
+.portfolio-box-9:hover .portfolio-shadow-box{
+    opacity: 0.7;
+    width: 100%;
+    height: 100%;
+}
+/* end portfolio section */
+
+/* start service section */
+.service-section .service-box{
+    width: 31%;
+    margin: 0px auto;
+    box-shadow: 0px 5px 90px 0px rgb(110 123 131 / 10%);
+    transition: 0.4s ease-in-out;
+}
+.service-section .service-box:hover{
+    box-shadow: 0px 5px 90px 0px rgb(110 123 131 / 30%);
+}
+.service-section .service-box i{
+    padding: 20px;
+    background-color: #f2f3f5;
+    border-radius: 50%;
+    font-size: 30px;
+    border-top-left-radius: 80px;
+    color: #0563bb;
+    transition: 0.5s ease-in-out;
+}
+.service-section .service-box:hover i{
+    background-color: #0563bb;
+    color: #fff;
+}
+.service-section .service-list-1, .service-list-2, .service-list-3{
+     display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}   
+/* end service section */
+
+/* start testimonial-section */
+.testimonial-section .carousel .carousel-indicators{
+    bottom: -50px;
+}
+.testimonial-section .carousel .carousel-indicators li{
+    width: 10px;
+    height: 10px;
+    border: 1px solid #0563bb;
+    border-radius: 50%;
+}
+
+.testimonial-section .carousel .carousel-indicators li.active{
+    background-color: #0563bb;
+}
+/* end testimonial-section */
+
+/* start contact section */
+.contact-section .icon-box i{
+    padding: 20px;
+    border-radius: 50%;
+    color: #0563bb;
+    transition: 0.4s ease-in-out;
+    z-index: 1000;
+}
+.contact-section .row .col-md-4 .icon-box:hover i{
+    background-color: #0563bb;
+    color: #fff;
+}
+.contact-section button{
+    width: 170px;
+    padding: 15px;
+    border: none;
+    background-color: #0563bb;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 25px;
+    border: none;
+}
+.contact-section button:hover{
+    background-color: #0563ee;
+}
+/* end contact section */
+
+/* start footer section */
+.footer-section{
+    background-color: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.footer-section h1{
+    font-family: 'Ubuntu',sans-serif;
+    color: #45505b;
+}
+.footer-section p{
+    font-style: italic;
+}
+.footer-section i{
+    padding: 15px;
+    background-color: #0563bb;
+    border-radius: 50%;
+    color: #fff;
+    margin: 0px 2px;
+}
+.footer-section i:hover{
+    background-color: #0563ee;
+}
+/* end footer section */
+
+/* start underline coding */
+.about-section,.fact-section,.skill-section,.resume-section,.portfolio-section,.service-section,.testimonial-section,.contact-section{
+    position: relative;
+}
+.about-section h1,.fact-section h1,.skill-section h1,.resume-section h1,.portfolio-section h1,.service-section h1,.testimonial-section h1,.contact-section h1{
+    font-family: ubuntu,sans-serif;
+    color: #45505b;
+}
+.about-section h1::before,.fact-section h1::before,.skill-section h1::before,.resume-section h1::before,.portfolio-section h1::before,.service-section h1::before,.testimonial-section h1::before,.contact-section h1::before{
+    content: '';
+    position: absolute;
+    width: 190px;
+    height: 1px;
+    background-color: #ddd;
+    display: block;
+    top: 125px;
+    left: calc(50% - 90px);
+
+}
+.about-section h1::after,.fact-section h1::after,.skill-section h1::after,.resume-section h1::after,.portfolio-section h1::after,.service-section h1::after,.testimonial-section h1::after,.contact-section h1::after{
+    content: '';
+    position: absolute;
+    width: 50px;
+    height: 3px;
+    background-color: #0563bb;
+    display: block;
+    top: 124px;
+    left: calc(50% - 20px);
+}
+.about-section h2{
+    font-family: ubuntu,sans-serif;
+    color: #728394;
+}
+/* end underline coding */
